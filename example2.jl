@@ -8,10 +8,10 @@ using JuMP, NEOSServer
 
 #Solver and NEOS settings
 model = Model() do
-    return NEOSServer.Optimizer(; email = "your_email@domain", solver = "Knitro") #Use your email address
+    return NEOSServer.Optimizer(; email = "your_email@domain", solver = "Knitro")   #Use your email address
 end
-set_optimizer_attribute(model, "ms_enable", 1); #Enable multistart 
-set_optimizer_attribute(model, "ms_maxsolves", 1000); #Number of initial conditions to test
+set_optimizer_attribute(model, "ms_enable", 1);                                     #Enable multistart 
+set_optimizer_attribute(model, "ms_maxsolves", 1000);                               #Number of initial conditions to test
 
 #Parameters
 alpha = 0.865765;
