@@ -88,7 +88,7 @@ G*L*Dn == F2*N;                                #eq (19)
 # abs.(H)*rho + abs.(F1)*ones(lp) <= rho;                   #eq (21) whithout output disturbances
 
 abs.(H)*ones(lg) + abs.(F2)*ones(ln) <= lambda*ones(lg);    #eq (20) whithout state disturbances
-abs.(H)*rho  + abs.(F2)*ones(ln) <= rho;                    #eq (20) whithout state disturbances
+abs.(H)*rho  + abs.(F2)*ones(ln) <= rho;                    #eq (21) whithout state disturbances
 
 V*G == I(nx);                                   #eq (22)
 
